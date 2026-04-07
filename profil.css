@@ -1,0 +1,32 @@
+.profil-box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    background: rgb(50, 120, 212);
+    padding: 40px;
+    width: 70%;
+    margin: auto;
+}
+
+#profil_billede {
+    background-color: rgb(30, 77, 137);
+    border: 12px solid rgb(30, 77, 137);
+    margin: 15px;
+}
+
+.profil_text_p {
+    margin: 8px;
+    font-size: 15px;
+    color: white;
+    text-align: left;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+}
+
+h2 {
+    text-align: center;
+    color: white;
+}

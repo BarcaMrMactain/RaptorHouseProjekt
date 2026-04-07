@@ -1,0 +1,119 @@
+
+/* GRID START */
+#index_container {
+display: grid;
+grid-template-columns: repeat(12, 1fr);
+grid-auto-rows: minmax(100px, auto);
+width: 100%;
+gap: 2rem;
+padding: 3rem;
+
+grid-template-areas: 
+"index_box1 index_box1 index_box1 index_box1 index_box1 index_box1 index_box1 index_box1 info info info info"
+"index_box2 index_box2 index_box2 index_box2 index_box2 index_box2 index_box2 index_box2 index_box2 index_box2 index_box2 index_box2"
+"index_article index_article index_article index_article index_article index_article index_article index_article index_article index_article index_article index_article"
+;}
+
+#index_box1 {
+  grid-area: index_box1;
+  border: solid rgb(50, 120, 212) 15px;
+}
+
+#index_box2 {
+  grid-area: index_box2;
+}
+
+#info {
+  grid-area: info;
+}
+
+#index_article {
+  grid-area: index_article;
+  color: white;
+}
+/* GRID END */
+
+#index_box1, #info, #index_box2, #index_article {
+  background-color: rgb(50, 120, 212);
+}
+
+#hero {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+main {
+  background-color: rgb(88, 88, 88);
+
+}
+
+/* INFO BOX START */
+.info-box {
+  margin: 15px;
+}
+
+.info-box .btn {
+    display: block;
+    width: 100%;
+    margin-top: 10px;
+    padding: 8px;
+    background-color: rgb(30, 77, 137);
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 4px;
+}
+
+.info-box .btn:hover {
+    background-color: rgb(25, 65, 120);
+}
+
+#small_info {
+  background-color: rgb(30, 77, 137);
+}
+
+#small_infoText {
+  padding: 15px;
+  margin: 15px;
+  color: white;
+}
+/* INFO BOX END */
+
+#home_billeder {
+    display: flex;
+    justify-content: center;
+}
+
+#index_galleri_1, #index_galleri_2, #index_galleri_3, #index_galleri_4 {
+    background-color: rgb(30, 77, 137);
+    border: 12px solid rgb(30, 77, 137);
+    margin: 15px;
+}
+
+#index_box2 img {
+    height: 150px;
+    width: auto;
+}
+
+
+.index_text_box {
+  display: block;
+  margin: 15px;
+  padding: 8px;
+  background-color: rgb(30, 77, 137);
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.float_left {
+  float: left;
+}
+
+footer {
+  text-align: center;
+  color: rgb(118, 118, 118);
+}

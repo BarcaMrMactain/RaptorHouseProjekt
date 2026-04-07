@@ -1,0 +1,75 @@
+
+
+.kontakt-box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    background: rgb(50, 120, 212);
+    padding: 40px;
+    width: 70%;
+    margin: auto;
+}
+
+.info-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 90%;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+}
+
+.info-box {
+    background-color: rgb(30, 77, 137);
+    padding: 15px 20px;
+    color: white;
+}
+
+.info-box h2, .info-box h3 {
+    margin-top: 0;
+    font-weight: bold;
+}
+
+.kontakt-btn {
+    width: 100%;
+    background: rgb(30, 77, 137);
+    border: none;
+    padding: 12px;
+    font-size: 17px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.kontakt-btn:hover {
+    filter: brightness(1.30);
+}
+
+.info, form {
+    background: rgb(30, 77, 137);
+    padding: 25px;
+    color: white;
+}
+
+form input, form textarea {
+    width: 95%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 2px solid white;
+    background: white;
+    color: black;
+    font-size: 15px;
+}
+
+form button {
+    margin-top: 12px;
+    padding: 10px 15px;
+    font-weight: bold;
+    background: white;
+    border: none;
+    color: rgb(30, 77, 137);
+    cursor: pointer;
+}

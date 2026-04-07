@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raptor House Opgave</title>
+    <link rel="stylesheet" href="kontakt.css">
+    <link rel="stylesheet" href="layout.css">
+    <link rel="icon" type="image/x-icon" href="/img/7e896649d0a9e3d1c3936eff8b945405.png">
+    <script src="script.js"></script>
+
+</head>
+
+<body>
+
+<header>
+    <img src="img/Honkai_Star_Rail_(logo).png" alt="billede af star rail logo">
+</header>
+
+    <nav id="navbar">
+        <div id="nav_wrapper">
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="label-toggle"></label>
+            <ul id="navigation">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="profil.html">Profil</a></li>
+                <li><a href="kontakt.html">kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="LayoutContainer">
+
+        <section id="kontakt">
+            <h1>Kontakt</h1>
+
+            <div class="kontakt-box">
+                
+                <!-- VENSTRE SIDE -->
+                <section class="info-container">
+
+                    <div class="info-box">
+                        <h2>Raptor House</h2>
+                        <address>100 QinZhou road<br>Kina 200234 Shang Hai Shi</address>
+                        <address>Tlf: 400-666-6312<br>hsrcs_en@hoyoverse.com</address>
+                    </div>
+
+                    <div class="info-box">
+                        <button onclick="location.href='kort.html'" class="kontakt-btn">Vis på kort</button>
+                    </div>
+
+                    <div class="info-box">
+                        <h3>Åbningstider:</h3>
+                        <address>
+                            Man-Tor: 11-22<br>
+                            Fre-Lør: 12-23<br>
+                            Søn: 12-22
+                        </address>
+                    </div>
+
+                </section>
+
+
+                <!-- HØJRE SIDE — KONTAKTFORM -->
+                <form id="kontaktForm">
+                    <h2>Send os en mail:</h2>
+
+                    <label for="navn">Navn:</label>
+                    <input type="text" id="navn" required>
+
+                    <label for="email"> Email:</label>
+                    <input type="email" id="email" required>
+
+                    <label for="emne">Emne:</label>
+                    <input type="text" id="emne" required>
+
+                    <label for="besked">Besked:</label>
+                    <textarea id="besked" rows="5" required></textarea>
+
+                    <button type="submit">Send</button>
+                </form>
+            </div>
+        </section>
+        
+    </main>
+
+<footer><p>Honkai: Star Rail, tog, i rummet, hsrcs_en@hoyoverse.com</p></footer>
+
+</body>
+
+</html>
